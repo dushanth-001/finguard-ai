@@ -4,3 +4,9 @@ psycopg2-binary
 python-dotenv
 matplotlib
 seaborn 
+scikit-learn
+xgboost
+lightgbm
+optuna
+joblib
+mlflow

@@ -1,0 +1,6 @@
+model,ROC-AUC,ROC-AUC std,PR-AUC
+XGBoost,0.8634,0.0043,0.3911
+LightGBM,0.8631,0.0049,0.3933
+Random Forest,0.862,0.0054,0.3904
+Logistic Regression (baseline),0.8549,0.0062,0.3751
+Dummy (baseline 0),0.5,0.0,0.067

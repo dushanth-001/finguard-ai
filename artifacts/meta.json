@@ -1,0 +1,21 @@
+{
+  "threshold": 0.59,
+  "roc_auc": 0.8703702936522499,
+  "pr_auc": 0.4216642540024231,
+  "cost_reduction": 0.5108594270486342,
+  "features": [
+    "revolving_utilization",
+    "age",
+    "past_due_30_59",
+    "debt_ratio",
+    "monthly_income",
+    "open_credit_lines",
+    "past_due_90",
+    "real_estate_loans",
+    "past_due_60_89",
+    "dependents",
+    "total_past_due",
+    "income_per_person",
+    "has_past_due"
+  ]
+}
