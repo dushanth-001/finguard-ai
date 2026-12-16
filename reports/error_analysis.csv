@@ -1,0 +1,13 @@
+by,,segment,customers,default_rate,recall,precision
+age_band,0,"(17, 25]",408,0.105,0.884,0.229
+age_band,1,"(25, 35]",2755,0.11,0.773,0.272
+age_band,2,"(35, 45]",4473,0.089,0.727,0.281
+age_band,3,"(45, 55]",5521,0.078,0.683,0.283
+age_band,4,"(55, 65]",4987,0.046,0.639,0.267
+age_band,5,"(65, 100]",4263,0.023,0.458,0.22
+income_band,0,Low,5602,0.091,0.741,0.28
+income_band,1,Mid-low,7775,0.066,0.731,0.288
+income_band,2,Mid-high,3428,0.064,0.689,0.268
+income_band,3,High,5602,0.046,0.549,0.225
+late_history,0,Has late,4424,0.227,0.917,0.308
+late_history,1,No late,17983,0.028,0.252,0.147
