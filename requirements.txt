@@ -21,3 +21,8 @@ sentence-transformers
 chromadb
 pypdf
 reportlab
+fastapi
+uvicorn
+python-multipart
+pyjwt
+bcrypt
