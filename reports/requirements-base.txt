@@ -1,0 +1,14 @@
+pandas
+sqlalchemy
+psycopg2-binary
+python-dotenv
+scikit-learn
+xgboost
+joblib
+shap
+matplotlib
+fastapi
+uvicorn
+python-multipart
+pyjwt
+bcrypt

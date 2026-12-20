@@ -28,3 +28,5 @@ pyjwt
 bcrypt
 streamlit
 requests
+pytest
+httpx
