@@ -84,8 +84,8 @@ if not st.session_state.token:
     st.info("👈 Please login or register from the sidebar.")
     st.stop()
 
-tab1, tab2, tab3, tab4 = st.tabs(
-    ["📋 Loan Check", "💬 AI Advisor Chat", "🕘 History", "📈 Model Info"])
+tab1, tab2, tab3, tab4, tab5 = st.tabs(
+    ["📋 Loan Check", "💬 AI Advisor Chat", "🕘 History", "📈 Model Info", "🚨 Drift"])
 
 # ================= TAB 1: LOAN CHECK =================
 with tab1:
@@ -191,3 +191,18 @@ with tab4:
     if os.path.exists("reports/confusion_matrix.png"):
         i2.markdown("#### Confusion matrix (test set)")
         i2.image("reports/confusion_matrix.png")
+
+# ================= TAB 5: DRIFT =================
+with tab5:
+    st.subheader("Data drift (PSI vs training data)")
+    st.caption("PSI < 0.1 stable | 0.1 to 0.25 moderate | > 0.25 drift")
+    if os.path.exists("reports/drift_report.csv"):
+        d = pd.read_csv("reports/drift_report.csv")
+        st.dataframe(d, use_container_width=True, hide_index=True)
+        st.bar_chart(d.set_index("feature")["psi"])
+        if (d["status"] == "DRIFT").any():
+            st.error("Significant drift detected. Retraining recommended.")
+        else:
+            st.success("No significant drift.")
+    else:
+        st.info("Run: python -m src.monitoring.drift") 

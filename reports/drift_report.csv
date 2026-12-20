@@ -1,0 +1,12 @@
+feature,psi,status
+revolving_utilization,3.101,DRIFT
+MODEL SCORE,1.9529,DRIFT
+monthly_income,1.4278,DRIFT
+age,0.395,DRIFT
+debt_ratio,0.0179,STABLE
+open_credit_lines,0.0175,STABLE
+past_due_30_59,0.0153,STABLE
+past_due_60_89,0.0141,STABLE
+dependents,0.0106,STABLE
+real_estate_loans,0.0037,STABLE
+past_due_90,0.0,STABLE
