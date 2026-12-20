@@ -11,6 +11,8 @@ jobs:
     env:
       JWT_SECRET: ci-test-secret-not-for-production-use-1234567890
       DB_URL: postgresql://user:pass@localhost:5432/test
+      GOOGLE_API_KEY: ci-dummy-key-not-for-production
+      GEMINI_API_KEY: ci-dummy-key-not-for-production
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
