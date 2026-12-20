@@ -26,3 +26,5 @@ uvicorn
 python-multipart
 pyjwt
 bcrypt
+streamlit
+requests
