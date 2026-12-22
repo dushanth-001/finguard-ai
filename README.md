@@ -60,7 +60,7 @@ LangChain, ChromaDB, Gemini, FastAPI, Streamlit, Docker, GitHub Actions, Azure
 
 ## Run locally
 ```bash
-git clone https://github.com/<dushanth-001>/finguard-ai.git
+git clone https://github.com/dushanth-001/finguard-ai.git
 cd finguard-ai
 # 1. Download cs-training.csv from Kaggle "Give Me Some Credit" into data/raw/
 # 2. Create .env with DB_URL, JWT_SECRET, GOOGLE_API_KEY, LLM_MODEL
