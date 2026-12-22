@@ -30,15 +30,15 @@ flowchart LR
 ## Results
 | Model | 5-fold CV ROC-AUC |
 |---|---|
-| Dummy baseline | <0.5> |
-| Logistic Regression | <0.8549> |
-| Random Forest | <0.862> |
-| LightGBM | <0.8631> |
-| **XGBoost (Optuna-tuned)** | **<0.8634>** |
+| Dummy baseline | 0.5 |
+| Logistic Regression | 0.8549 |
+| Random Forest | 0.862 |
+| LightGBM | 0.8631 |
+| **XGBoost (Optuna-tuned)** | **0.8634** |
 
-- Test ROC-AUC: **<0.870>**, PR-AUC: **<0.422>**
+- Test ROC-AUC: **0.870**, PR-AUC: **0.422**
 - Threshold chosen by business cost (missed defaulter = 10x wrong rejection)
-- Cost reduction vs approving everyone: **<51>%**
+- Cost reduction vs approving everyone: **51%**
 
 ## Key features
 - **Data engineering:** PostgreSQL + Pandas ETL; found dataset error codes (96/98) during EDA and fixed them
